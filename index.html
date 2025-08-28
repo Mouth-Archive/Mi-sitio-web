@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mouth Archive - Unknown Files</title>
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/1828/1828843.png" type="image/png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background: #0a0a0a;
+      color: #e0e0e0;
+      font-family: 'Courier New', monospace;
+      overflow: hidden;
+    }
+    .mystery-seal {
+      border: 2px solid #ff0033;
+      color: #ff0033;
+      display: inline-block;
+      padding: 0.5rem 1rem;
+      transform: rotate(-5deg);
+      font-weight: bold;
+      text-transform: uppercase;
+      animation: pulse 3s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 0.7; transform: rotate(-5deg) scale(1); }
+      50% { opacity: 1; transform: rotate(-5deg) scale(1.1); }
+    }
+    .fog {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      background: url('https://www.transparenttextures.com/patterns/asfalt-dark.png');
+      mix-blend-mode: lighten;
+      opacity: 0.05;
+      z-index: 1;
+    }
+    .glitch-symbols span {
+      position: absolute;
+      font-size: 1.2rem;
+      font-weight: bold;
+      color: #ff0033;
+      opacity: 0.6;
+      animation: glitchMove 6s linear infinite;
+    }
+    @keyframes glitchMove {
+      from { transform: translateY(-10vh) translateX(0); opacity: 0; }
+      25% { opacity: 1; }
+      to { transform: translateY(110vh) translateX(10px); opacity: 0; }
+    }
+    .glitch-text {
+      position: relative;
+      font-size: 2.5rem;
+      font-weight: bold;
+      text-transform: uppercase;
+      color: #e0e0e0;
+      animation: glitch 3s infinite;
+    }
+    @keyframes glitch {
+      0% { text-shadow: 2px 0 red, -2px 0 blue; }
+      20% { text-shadow: -2px 0 red, 2px 0 blue; }
+      40% { text-shadow: 2px 2px red, -2px -2px blue; }
+      60% { text-shadow: -2px 2px red, 2px -2px blue; }
+      80% { text-shadow: 2px -2px red, -2px 2px blue; }
+      100% { text-shadow: none; }
+    }
+  </style>
+</head>
+<body class="flex flex-col items-center justify-center min-h-screen text-center relative">
+
+  <div class="fog"></div>
+
+  <div class="mystery-seal">UNKNOWN FILES</div>
+  <h1 class="glitch-text mt-4 tracking-widest">Mouth Archive</h1>
+  <p class="mt-2 text-red-500 italic">Beyond the obvious. Restricted view.</p>
+
+  <div class="w-11/12 md:w-3/4 h-[60vh] mt-8 relative z-10">
+
+
+<link rel="stylesheet" href="https://cdnc.heyzine.com/release/heyzine.3.css" as="style" onload="this.onload=null;this.rel='stylesheet'"> <div ontouchstart="this.classList.toggle('hover');" class="heyzine-flip" style="max-width: 400px;"><div class="container"><div class="front fp-w fp-fh fp-h" style="min-height: 305px; height: 305px;"><img src="https://cdnc.heyzine.com/flip-book/cover/7bcedc3867.jpg" class="img-front fp-thumb"> <div class="inner"><h5 class="fp-title"></h5></div></div> <div class="back fp-w fp-fh fp-h" style="min-height: 305px; height: 305px;"><img src="https://cdnc.heyzine.com/flip-book/cover/7bcedc3867.jpg" class="img-back fp-thumb"> <div class="inner"><p><span class="fp-subtitle"></span><br> <a href="https://heyzine.com/flip-book/7bcedc3867.html" target="_BLANK" class="fp-link">Ver</a></p></div></div></div></div>
+
+
+
+
+
+  <p class="mt-4 text-sm opacity-70 italic">Whispers in the dark...</p>
+
+  <div class="flex space-x-6 mt-6 relative z-10">
+    <a href="INSTAGRAM_URL" target="_blank" class="hover:text-red-500">Instagram</a>
+    <a href="PATREON_URL" target="_blank" class="hover:text-red-500">Patreon</a>
+    <a href="SPOTIFY_URL" target="_blank" class="hover:text-red-500">Spotify</a>
+    <a href="CAFESITO_URL" target="_blank" class="hover:text-red-500">Cafecito</a>
+    <a href="TELLYNOM_URL" target="_blank" class="hover:text-red-500">Tellonym</a>
+  </div>
+
+  <!-- Símbolos glitch flotantes -->
+  <div class="glitch-symbols">
+    <span style="left:10%; animation-delay:0s;">#</span>
+    <span style="left:25%; animation-delay:1s;">%</span>
+    <span style="left:40%; animation-delay:2s;">&</span>
+    <span style="left:55%; animation-delay:3s;">*</span>
+    <span style="left:70%; animation-delay:4s;">$</span>
+    <span style="left:85%; animation-delay:5s;">@</span>
+  </div>
+
+</body>
+</html>
